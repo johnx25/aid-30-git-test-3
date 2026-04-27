@@ -1,0 +1,13 @@
+candidate_id,name,source,current_stage,status,applied_at,screen_at,founder_intro_at,deep_dive_at,practical_pairing_at,final_panel_at,references_at,offer_at,hired_at,rejected_at,withdrawn_at,stage_entered_at,last_interaction_at,notes
+C-001,Alex Kim,referral,hired,hired,2026-03-28,2026-03-29,2026-03-31,2026-04-02,2026-04-05,2026-04-08,2026-04-10,2026-04-12,2026-04-16,,,2026-04-16,2026-04-16,Accepted offer
+C-002,Sam Rivera,outbound,offer,active,2026-04-03,2026-04-04,2026-04-06,2026-04-09,2026-04-12,2026-04-15,2026-04-18,2026-04-20,,,,2026-04-20,2026-04-25,Offer pending
+C-003,Taylor Shah,referral,rejected,rejected,2026-04-01,2026-04-02,2026-04-05,2026-04-08,2026-04-11,2026-04-14,,,,2026-04-17,,2026-04-17,2026-04-17,No-hire after panel
+C-004,Jordan Lee,community,deep_dive,active,2026-04-10,2026-04-11,2026-04-15,2026-04-19,,,,,,,,2026-04-19,2026-04-24,Deep dive follow-up pending
+C-005,Riley Chen,outbound,founder_intro,active,2026-04-16,2026-04-17,2026-04-22,,,,,,,,,2026-04-22,2026-04-23,Needs schedule for deep dive
+C-006,Morgan Patel,investor_intro,withdrawn,withdrawn,2026-04-04,2026-04-06,2026-04-08,,,,,,,,2026-04-09,2026-04-09,2026-04-09,Withdrew for another offer
+C-007,Casey Nguyen,referral,practical_pairing,active,2026-04-07,2026-04-08,2026-04-10,2026-04-13,2026-04-18,,,,,,,2026-04-18,2026-04-26,Pairing debrief due
+C-008,Jamie Brooks,outbound,applied,active,2026-04-22,,,,,,,,,,,2026-04-22,2026-04-22,Awaiting initial screen
+C-009,Robin Cruz,community,screen,active,2026-04-20,2026-04-23,,,,,,,,,,2026-04-23,2026-04-23,Screen complete intro not booked
+C-010,Drew Foster,referral,references,active,2026-04-05,2026-04-06,2026-04-08,2026-04-11,2026-04-14,2026-04-17,2026-04-21,,,,,2026-04-21,2026-04-26,Reference checks in progress
+C-011,Avery Diaz,outbound,rejected,rejected,2026-04-09,2026-04-10,2026-04-13,2026-04-16,,,,,,2026-04-18,,2026-04-18,2026-04-18,Failed technical depth bar
+C-012,Quinn Adams,operator_network,screen,active,2026-04-25,2026-04-26,,,,,,,,,,2026-04-26,2026-04-26,Strong profile from operator intro
