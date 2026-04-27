@@ -15,11 +15,13 @@ if [ -z "${GITHUB_TOKEN:-}" ]; then
   exit 1
 fi
 
-REPO_NAME="${1:-aid-19-github-repository}"
+REPO_NAME="${1:-aid-20-github-repository}"
 BASE_BRANCH="${BASE_BRANCH:-main}"
 FEATURE_BRANCH="${FEATURE_BRANCH:-feat/add-hiring-ops-assets}"
 VISIBILITY="${VISIBILITY:-private}"
-DESCRIPTION="${DESCRIPTION:-Repository for issue AID-19}"
+DESCRIPTION="${DESCRIPTION:-Repository for issue AID-20}"
+PR_TITLE="${PR_TITLE:-feat: add hiring operations toolkit assets}"
+PR_BODY="${PR_BODY:-Adds hiring operations docs, trackers, templates, and automation scripts for issue AID-20.}"
 
 api() {
   local method="$1"
@@ -85,7 +87,7 @@ git push -u origin "$BASE_BRANCH"
 git push -u origin "$FEATURE_BRANCH"
 
 pr_payload=$(cat <<JSON
-{"title":"feat: add hiring operations toolkit assets","head":"${FEATURE_BRANCH}","base":"${BASE_BRANCH}","body":"Adds hiring operations docs, trackers, templates, and automation scripts for issue AID-19."}
+{"title":"${PR_TITLE}","head":"${FEATURE_BRANCH}","base":"${BASE_BRANCH}","body":"${PR_BODY}"}
 JSON
 )
 pr_resp="$(api POST "https://api.github.com/repos/${OWNER}/${REPO_NAME}/pulls" "$pr_payload")"
