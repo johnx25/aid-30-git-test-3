@@ -1,0 +1,59 @@
+event_id,prospect_id,campaign_id,event_type,event_at,channel,template_id,owner,outcome,notes
+E-001,P-001,OB-APR-ENG-01,added_to_campaign,2026-04-02,email,,,ceo,neutral,Imported from April list
+E-002,P-001,OB-APR-ENG-01,research_completed,2026-04-02,internal,,,ceo,neutral,Role and startup fit validated
+E-003,P-001,OB-APR-ENG-01,first_touch_sent,2026-04-03,email,T-001,ceo,neutral,Personalized outbound
+E-004,P-001,OB-APR-ENG-01,followup_sent,2026-04-04,email,T-004,ceo,neutral,First follow-up
+E-005,P-001,OB-APR-ENG-01,response_received,2026-04-05,email,,ceo,positive,Asked for call details
+E-006,P-001,OB-APR-ENG-01,intro_booked,2026-04-08,calendar,,ceo,positive,Intro completed
+E-007,P-001,OB-APR-ENG-01,converted_to_funnel,2026-04-08,internal,,ceo,positive,Candidate C-002
+E-008,P-002,OB-APR-ENG-01,added_to_campaign,2026-04-03,email,,,ceo,neutral,Prospect added
+E-009,P-002,OB-APR-ENG-01,research_completed,2026-04-03,internal,,,ceo,neutral,Strong GitHub history
+E-010,P-002,OB-APR-ENG-01,first_touch_sent,2026-04-04,email,T-001,ceo,neutral,Initial email sent
+E-011,P-002,OB-APR-ENG-01,followup_sent,2026-04-07,email,T-004,ceo,neutral,Follow-up one
+E-012,P-002,OB-APR-ENG-01,followup_sent,2026-04-18,email,T-005,ceo,neutral,Follow-up two
+E-013,P-003,OB-APR-ENG-01,added_to_campaign,2026-04-04,email,,,ceo,neutral,Prospect added
+E-014,P-003,OB-APR-ENG-01,research_completed,2026-04-04,internal,,,ceo,neutral,Strong backend and platform mix
+E-015,P-003,OB-APR-ENG-01,first_touch_sent,2026-04-08,email,T-002,ceo,neutral,Deep dive opener
+E-016,P-003,OB-APR-ENG-01,followup_sent,2026-04-20,email,T-004,ceo,neutral,Follow-up one
+E-017,P-003,OB-APR-ENG-01,response_received,2026-04-24,email,,ceo,positive,Open to call next week
+E-018,P-004,OB-APR-ENG-01,added_to_campaign,2026-04-05,email,,,ceo,neutral,Prospect added
+E-019,P-004,OB-APR-ENG-01,research_completed,2026-04-05,internal,,,ceo,neutral,Referral and project fit
+E-020,P-004,OB-APR-ENG-01,first_touch_sent,2026-04-06,email,T-001,ceo,neutral,Referral context message
+E-021,P-004,OB-APR-ENG-01,response_received,2026-04-07,email,,ceo,positive,Interested in intro
+E-022,P-004,OB-APR-ENG-01,intro_booked,2026-04-29,calendar,,ceo,positive,Intro scheduled
+E-023,P-005,OB-APR-ENG-01,added_to_campaign,2026-04-05,email,,,ceo,neutral,Prospect added
+E-024,P-005,OB-APR-ENG-01,research_completed,2026-04-06,internal,,,ceo,neutral,Strong backend depth
+E-025,P-005,OB-APR-ENG-01,first_touch_sent,2026-04-08,email,T-003,ceo,neutral,Mission-led message
+E-026,P-005,OB-APR-ENG-01,response_received,2026-04-10,email,,ceo,negative,Comp mismatch
+E-027,P-005,OB-APR-ENG-01,disqualified,2026-04-10,internal,,ceo,negative,Closed lost
+E-028,P-006,OB-APR-ENG-01,added_to_campaign,2026-04-12,email,,,ceo,neutral,Prospect added
+E-029,P-006,OB-APR-ENG-01,research_completed,2026-04-24,internal,,,ceo,neutral,Profile reviewed
+E-030,P-007,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-08,email,,,cto,neutral,Prospect added
+E-031,P-007,OB-APR-FOUNDERS-02,research_completed,2026-04-08,internal,,,cto,neutral,Founding experience validated
+E-032,P-007,OB-APR-FOUNDERS-02,first_touch_sent,2026-04-10,email,T-002,cto,neutral,Technical ownership angle
+E-033,P-007,OB-APR-FOUNDERS-02,response_received,2026-04-12,email,,cto,positive,Fast positive response
+E-034,P-007,OB-APR-FOUNDERS-02,intro_booked,2026-04-14,calendar,,cto,positive,Intro booked
+E-035,P-007,OB-APR-FOUNDERS-02,converted_to_funnel,2026-04-14,internal,,cto,positive,Candidate C-005
+E-036,P-008,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-10,email,,,cto,neutral,Prospect added
+E-037,P-008,OB-APR-FOUNDERS-02,research_completed,2026-04-11,internal,,,cto,neutral,Strong shipping history
+E-038,P-008,OB-APR-FOUNDERS-02,first_touch_sent,2026-04-12,email,T-001,cto,neutral,Direct intro ask
+E-039,P-008,OB-APR-FOUNDERS-02,response_received,2026-04-15,email,,cto,positive,Open to interview
+E-040,P-008,OB-APR-FOUNDERS-02,intro_booked,2026-04-17,calendar,,cto,positive,Intro booked
+E-041,P-008,OB-APR-FOUNDERS-02,converted_to_funnel,2026-04-17,internal,,cto,positive,Candidate C-008
+E-042,P-009,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-11,email,,,cto,neutral,Prospect added
+E-043,P-009,OB-APR-FOUNDERS-02,research_completed,2026-04-12,internal,,,cto,neutral,Strong profile and scope fit
+E-044,P-009,OB-APR-FOUNDERS-02,first_touch_sent,2026-04-14,email,T-003,cto,neutral,Founder mission note
+E-045,P-009,OB-APR-FOUNDERS-02,followup_sent,2026-04-17,email,T-004,cto,neutral,Follow-up one
+E-046,P-009,OB-APR-FOUNDERS-02,response_received,2026-04-18,email,,cto,negative,Staying at current company
+E-047,P-009,OB-APR-FOUNDERS-02,disqualified,2026-04-18,internal,,cto,negative,Closed lost
+E-048,P-010,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-12,email,,,cto,neutral,Prospect added
+E-049,P-010,OB-APR-FOUNDERS-02,research_completed,2026-04-13,internal,,,cto,neutral,Strong full stack signal
+E-050,P-010,OB-APR-FOUNDERS-02,first_touch_sent,2026-04-15,email,T-001,cto,neutral,Initial outreach
+E-051,P-010,OB-APR-FOUNDERS-02,followup_sent,2026-04-16,email,T-004,cto,neutral,Follow-up one
+E-052,P-010,OB-APR-FOUNDERS-02,response_received,2026-04-17,email,,cto,positive,Interested quickly
+E-053,P-010,OB-APR-FOUNDERS-02,intro_booked,2026-04-19,calendar,,cto,positive,Intro booked
+E-054,P-010,OB-APR-FOUNDERS-02,converted_to_funnel,2026-04-19,internal,,cto,positive,Candidate C-011
+E-055,P-011,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-18,email,,,cto,neutral,Prospect added
+E-056,P-011,OB-APR-FOUNDERS-02,research_completed,2026-04-19,internal,,,cto,neutral,Warm intro path
+E-057,P-011,OB-APR-FOUNDERS-02,first_touch_sent,2026-04-22,email,T-001,cto,neutral,Initial outreach
+E-058,P-012,OB-APR-FOUNDERS-02,added_to_campaign,2026-04-26,email,,,cto,neutral,Net new lead
