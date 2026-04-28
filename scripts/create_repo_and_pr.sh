@@ -15,13 +15,13 @@ if [ -z "${GITHUB_TOKEN:-}" ]; then
   exit 1
 fi
 
-REPO_NAME="${1:-aid-20-github-repository}"
+REPO_NAME="${1:-aid-28-test-github}"
 BASE_BRANCH="${BASE_BRANCH:-main}"
-FEATURE_BRANCH="${FEATURE_BRANCH:-feat/add-hiring-ops-assets}"
+FEATURE_BRANCH="${FEATURE_BRANCH:-feat/aid-28-test-github}"
 VISIBILITY="${VISIBILITY:-private}"
-DESCRIPTION="${DESCRIPTION:-Repository for issue AID-20}"
-PR_TITLE="${PR_TITLE:-feat: add hiring operations toolkit assets}"
-PR_BODY="${PR_BODY:-Adds hiring operations docs, trackers, templates, and automation scripts for issue AID-20.}"
+DESCRIPTION="${DESCRIPTION:-Repository for issue AID-28}"
+PR_TITLE="${PR_TITLE:-feat: AID-28 GitHub automation test}"
+PR_BODY="${PR_BODY:-Adds the AID-28 GitHub automation test artifact.}"
 
 api() {
   local method="$1"
